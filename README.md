@@ -33,13 +33,10 @@ Tecnologias presentes nos meus projetos e estudos:
 ![TypeScript](https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white)
 ![React](https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-000000?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-000000?style=for-the-badge&logo=supabase&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-000000?style=for-the-badge&logo=vite&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-000000?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=white)
-![FAISS](https://img.shields.io/badge/FAISS-000000?style=for-the-badge)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge)
 
 </div>
 
@@ -49,27 +46,19 @@ Tecnologias presentes nos meus projetos e estudos:
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <h3><a href="https://github.com/1joao-dev/zorvi-startup">ZORVI</a></h3>
       <p>Plataforma mobile-first de descoberta local, comunidade, mapas, catálogo e comparação de preços. Projeto em fase beta.</p>
       <p><img src="https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=white"> <img src="https://img.shields.io/badge/TypeScript-000000?style=flat-square&logo=typescript&logoColor=white"> <img src="https://img.shields.io/badge/Supabase-000000?style=flat-square&logo=supabase&logoColor=white"></p>
       <a href="https://github.com/1joao-dev/zorvi-startup">Ver repositório →</a>
     </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/1joao-dev/medai-rag-healthcare">MedAI</a></h3>
-      <p>Assistente experimental para consulta de documentos usando RAG, embeddings e modelos de linguagem. Projeto educacional, sem finalidade de orientação médica.</p>
-      <p><img src="https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white"> <img src="https://img.shields.io/badge/FastAPI-000000?style=flat-square&logo=fastapi&logoColor=white"> <img src="https://img.shields.io/badge/FAISS-000000?style=flat-square"></p>
-      <a href="https://github.com/1joao-dev/medai-rag-healthcare">Ver repositório →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/1joao-dev/uniqocampus">UniQ Campus</a></h3>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/1joao-dev/uniqocampus">UniQo</a></h3>
       <p>Plataforma web acadêmica com interface responsiva, componentes reutilizáveis e foco na experiência do estudante.</p>
       <p><img src="https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=white"> <img src="https://img.shields.io/badge/TypeScript-000000?style=flat-square&logo=typescript&logoColor=white"> <img src="https://img.shields.io/badge/Tailwind-000000?style=flat-square&logo=tailwindcss&logoColor=white"></p>
       <a href="https://github.com/1joao-dev/uniqocampus">Ver repositório →</a>
     </td>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <h3><a href="https://github.com/1joao-dev/puffhouse-pods">Puff House Pods</a></h3>
       <p>Site institucional para apresentação de marca e produtos, com navegação moderna e layout responsivo.</p>
       <p><img src="https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=white"> <img src="https://img.shields.io/badge/TypeScript-000000?style=flat-square&logo=typescript&logoColor=white"> <img src="https://img.shields.io/badge/Vite-000000?style=flat-square&logo=vite&logoColor=white"></p>
