@@ -6,8 +6,8 @@
 
 Estudante de Engenharia da Computação · Desenvolvimento Full Stack · Inteligência Artificial
 
-[![Instagram](https://img.shields.io/badge/Instagram-1joao.dev-111111?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/1joao.dev/)
-[![GitHub](https://img.shields.io/badge/GitHub-1joao--dev-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/1joao-dev)
+[![Instagram](https://img.shields.io/badge/Instagram-1joao.dev-000000?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/1joao.dev/)
+[![GitHub](https://img.shields.io/badge/GitHub-1joao--dev-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/1joao-dev)
 
 </div>
 
@@ -15,46 +15,96 @@ Estudante de Engenharia da Computação · Desenvolvimento Full Stack · Intelig
 
 ## Sobre mim
 
-Olá! Eu sou o **João**. Estou cursando Engenharia da Computação e gosto de transformar ideias em projetos que resolvem problemas reais.
+Olá! Eu sou o **João**. Curso Engenharia da Computação e gosto de transformar ideias em projetos que resolvem problemas reais.
 
-Tenho explorado o desenvolvimento de aplicações, sistemas personalizados, automações e soluções com inteligência artificial. Compartilho por aqui meus projetos, aprendizados e a evolução nessa jornada.
+Tenho explorado o desenvolvimento de aplicações, sistemas personalizados, automações e soluções com inteligência artificial. Aqui compartilho projetos, aprendizados e a evolução nessa jornada.
 
-- Desenvolvendo projetos Full Stack e aplicações web.
-- Explorando IA, LLMs e integrações inteligentes.
-- Criando automações para simplificar tarefas e processos.
-- Aprendendo, testando e construindo algo novo todos os dias.
+- 💻 Desenvolvimento de aplicações e sistemas web.
+- 🤖 Inteligência artificial, LLMs e integrações.
+- ⚙️ Automações e soluções para simplificar processos.
+- 🎓 Engenharia da Computação, estudos e projetos na prática.
 
 ## Tecnologias e ferramentas
 
-Tecnologias que fazem parte dos meus projetos e estudos:
+Tecnologias presentes nos meus projetos e estudos:
 
 <div align="center">
 
-![TypeScript](https://img.shields.io/badge/TypeScript-111111?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=white)
-![React](https://img.shields.io/badge/React-111111?style=for-the-badge&logo=react&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-111111?style=for-the-badge&logo=supabase&logoColor=white)
-![Artificial Intelligence](https://img.shields.io/badge/AI%20%26%20LLMs-111111?style=for-the-badge&logo=openai&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white)
+![React](https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-000000?style=for-the-badge&logo=fastapi&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-000000?style=for-the-badge&logo=supabase&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-000000?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-000000?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=white)
+![FAISS](https://img.shields.io/badge/FAISS-000000?style=for-the-badge)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge)
 
 </div>
 
 ## Projetos em destaque
 
-| Projeto | Sobre |
-|---|---|
-| [ZORVI](https://github.com/1joao-dev/zorvi-startup) | Projeto de startup em desenvolvimento. |
-| [MedAI RAG Healthcare](https://github.com/1joao-dev/medai-rag-healthcare) | Assistente inteligente baseado em RAG, embeddings e LLMs para documentos de saúde. |
-| [UniQ Campus](https://github.com/1joao-dev/uniqocampus) | Projeto em desenvolvimento. |
+<div align="center">
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/1joao-dev/zorvi-startup">ZORVI</a></h3>
+      <p>Plataforma mobile-first de descoberta local, comunidade, mapas, catálogo e comparação de preços. Projeto em fase beta.</p>
+      <p><img src="https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=white"> <img src="https://img.shields.io/badge/TypeScript-000000?style=flat-square&logo=typescript&logoColor=white"> <img src="https://img.shields.io/badge/Supabase-000000?style=flat-square&logo=supabase&logoColor=white"></p>
+      <a href="https://github.com/1joao-dev/zorvi-startup">Ver repositório →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/1joao-dev/medai-rag-healthcare">MedAI</a></h3>
+      <p>Assistente experimental para consulta de documentos usando RAG, embeddings e modelos de linguagem. Projeto educacional, sem finalidade de orientação médica.</p>
+      <p><img src="https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white"> <img src="https://img.shields.io/badge/FastAPI-000000?style=flat-square&logo=fastapi&logoColor=white"> <img src="https://img.shields.io/badge/FAISS-000000?style=flat-square"></p>
+      <a href="https://github.com/1joao-dev/medai-rag-healthcare">Ver repositório →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/1joao-dev/uniqocampus">UniQ Campus</a></h3>
+      <p>Plataforma web acadêmica com interface responsiva, componentes reutilizáveis e foco na experiência do estudante.</p>
+      <p><img src="https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=white"> <img src="https://img.shields.io/badge/TypeScript-000000?style=flat-square&logo=typescript&logoColor=white"> <img src="https://img.shields.io/badge/Tailwind-000000?style=flat-square&logo=tailwindcss&logoColor=white"></p>
+      <a href="https://github.com/1joao-dev/uniqocampus">Ver repositório →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/1joao-dev/puffhouse-pods">Puff House Pods</a></h3>
+      <p>Site institucional para apresentação de marca e produtos, com navegação moderna e layout responsivo.</p>
+      <p><img src="https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=white"> <img src="https://img.shields.io/badge/TypeScript-000000?style=flat-square&logo=typescript&logoColor=white"> <img src="https://img.shields.io/badge/Vite-000000?style=flat-square&logo=vite&logoColor=white"></p>
+      <a href="https://github.com/1joao-dev/puffhouse-pods">Ver repositório →</a>
+    </td>
+  </tr>
+</table>
+
+</div>
+
+## Estatísticas do GitHub
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=1joao-dev&show_icons=true&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=DDDDDD&icon_color=FFFFFF&include_all_commits=true" alt="Estatísticas do GitHub de João">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=1joao-dev&layout=compact&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=DDDDDD&langs_count=8" alt="Linguagens mais utilizadas nos repositórios públicos de João">
+
+</div>
+
+<sub>As estatísticas e linguagens são geradas automaticamente a partir da atividade e dos repositórios públicos do GitHub. Os cards dependem de um serviço externo de estatísticas.</sub>
 
 ## Além do código
 
-A tecnologia é uma parte da minha rotina, não a única. Também compartilho estudos, faculdade, bastidores dos projetos, ideias e um pouco do dia a dia.
+Tecnologia também faz parte da rotina: faculdade, estudos, bastidores dos projetos, novas ferramentas, ideias e momentos do dia a dia. Quero compartilhar o processo — não só o resultado final.
 
 ## Vamos nos conectar?
 
-Tem uma ideia, quer trocar conhecimento ou conversar sobre tecnologia e desenvolvimento?
+Tem uma ideia, quer trocar conhecimento ou conversar sobre desenvolvimento e tecnologia?
 
-**Me chama no Instagram:** [@1joao.dev](https://www.instagram.com/1joao.dev/)
+<div align="center">
+
+[![Instagram](https://img.shields.io/badge/Instagram-@1joao.dev-000000?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/1joao.dev/)
+
+</div>
 
 ---
 
