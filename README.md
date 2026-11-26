@@ -46,19 +46,27 @@ Tecnologias presentes nos meus projetos e estudos:
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/1joao-dev/zorvi-startup">ZORVI</a></h3>
       <p>Plataforma mobile-first de descoberta local, comunidade, mapas, catálogo e comparação de preços. Projeto em fase beta.</p>
       <p><img src="https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=white"> <img src="https://img.shields.io/badge/TypeScript-000000?style=flat-square&logo=typescript&logoColor=white"> <img src="https://img.shields.io/badge/Supabase-000000?style=flat-square&logo=supabase&logoColor=white"></p>
       <a href="https://github.com/1joao-dev/zorvi-startup">Ver repositório →</a>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/1joao-dev/uniqocampus">UniQo</a></h3>
       <p>Plataforma web acadêmica com interface responsiva, componentes reutilizáveis e foco na experiência do estudante.</p>
       <p><img src="https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=white"> <img src="https://img.shields.io/badge/TypeScript-000000?style=flat-square&logo=typescript&logoColor=white"> <img src="https://img.shields.io/badge/Tailwind-000000?style=flat-square&logo=tailwindcss&logoColor=white"></p>
       <a href="https://github.com/1joao-dev/uniqocampus">Ver repositório →</a>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/1joao-dev/k9store">K9 Store</a></h3>
+      <p>Plataforma de comércio digital com catálogo, carrinho, carteira, painel administrativo, suporte e pagamentos via Pix/Mercado Pago.</p>
+      <p><img src="https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=white"> <img src="https://img.shields.io/badge/TypeScript-000000?style=flat-square&logo=typescript&logoColor=white"> <img src="https://img.shields.io/badge/Supabase-000000?style=flat-square&logo=supabase&logoColor=white"></p>
+      <a href="https://github.com/1joao-dev/k9store">Ver repositório →</a>
+    </td>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/1joao-dev/puffhouse-pods">Puff House Pods</a></h3>
       <p>Site institucional para apresentação de marca e produtos, com navegação moderna e layout responsivo.</p>
       <p><img src="https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=white"> <img src="https://img.shields.io/badge/TypeScript-000000?style=flat-square&logo=typescript&logoColor=white"> <img src="https://img.shields.io/badge/Vite-000000?style=flat-square&logo=vite&logoColor=white"></p>
