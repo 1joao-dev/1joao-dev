@@ -31,6 +31,7 @@ Tecnologias presentes nos meus projetos e estudos:
 <div align="center">
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white)
 ![React](https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-000000?style=for-the-badge&logo=supabase&logoColor=white)
@@ -71,6 +72,14 @@ Tecnologias presentes nos meus projetos e estudos:
       <p>Site institucional para apresentação de marca e produtos, com navegação moderna e layout responsivo.</p>
       <p><img src="https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=white"> <img src="https://img.shields.io/badge/TypeScript-000000?style=flat-square&logo=typescript&logoColor=white"> <img src="https://img.shields.io/badge/Vite-000000?style=flat-square&logo=vite&logoColor=white"></p>
       <a href="https://github.com/1joao-dev/puffhouse-pods">Ver repositório →</a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/1joao-dev/gerador-de-teste-iptv">IPTV Flow</a></h3>
+      <p>Aplicação web mobile-first para solicitar e acompanhar testes IPTV, com automação do atendimento, histórico protegido, autenticação e gerenciamento de contas e planos.</p>
+      <p><img src="https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=white"> <img src="https://img.shields.io/badge/TypeScript-000000?style=flat-square&logo=typescript&logoColor=white"> <img src="https://img.shields.io/badge/Node.js-000000?style=flat-square&logo=nodedotjs&logoColor=white"> <img src="https://img.shields.io/badge/Playwright-000000?style=flat-square&logo=playwright&logoColor=white"> <img src="https://img.shields.io/badge/Docker-000000?style=flat-square&logo=docker&logoColor=white"></p>
+      <a href="https://iptv-flow-weld.vercel.app/">Acessar aplicação →</a> · <a href="https://github.com/1joao-dev/gerador-de-teste-iptv">Ver repositório →</a>
     </td>
   </tr>
 </table>
